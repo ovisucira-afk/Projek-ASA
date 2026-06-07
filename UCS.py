@@ -61,14 +61,11 @@ def ucs(graph, start, goal):
 
         current_cost, current_node = heapq.heappop(pq)
 
-        # jika sudah pernah diproses, skip
         if current_node in visited:
             continue
 
-        # node benar-benar dikunjungi
         visited.add(current_node)
 
-        # goal ditemukan
         if current_node == goal:
 
             path = reconstruct_path(
